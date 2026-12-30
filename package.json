@@ -17,7 +17,8 @@
     "lint": "biome lint $([ $CI ] && echo '' || echo '--write')",
     "format": "biome format $([ $CI ] && echo '' || echo '--write')",
     "verify": "npm run lint && npm run format",
-    "prepublishOnly": "npm run test"
+    "prepublishOnly": "npm run test",
+    "prepare": "husky"
   },
   "author": "Matt Hinchliffe",
   "contributors": [
@@ -37,7 +38,9 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.12",
-    "chai": "^6.3.0"
+    "chai": "^6.3.0",
+    "husky": "^9.1.6",
+    "lint-staged": "^17.7.0"
   },
   "peerDependencies": {
     "chai": "^5.0.0 || ^6.0.0"
