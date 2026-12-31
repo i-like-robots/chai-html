@@ -80,6 +80,13 @@ describe('Chai HTML', () => {
         )
       })
 
+      it('keeps elements that follow text and merges text only between elements', () => {
+        expect('<p>ab<b>x</b></p>').html.ignoringComments.to.not.equal('<p>ab<i>y</i></p>')
+        expect('<p>a<!--1-->b<b>x</b>c<!--2-->d</p>').html.ignoringComments.to.equal(
+          '<p>ab<b>x</b>cd</p>'
+        )
+      })
+
       it('ignores complex comments if ignoringComments flag set', () => {
         expect(c).html.ignoringComments.to.equal(d)
       })
