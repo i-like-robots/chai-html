@@ -1,8 +1,7 @@
 .github/
+.husky/
 test/
 
 .editorconfig
-.eslintignore
-.eslintrc.js
-.prettierignore
-.prettierrc.json
+.lintstagedrc
+biome.json
